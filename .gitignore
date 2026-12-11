@@ -16,3 +16,4 @@ scrollcraft/
 
 # Generated on every site deploy by scripts/funding.mjs
 site/funding.json
+.claude/

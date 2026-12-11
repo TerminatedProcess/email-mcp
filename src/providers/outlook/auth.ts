@@ -144,7 +144,8 @@ export class OutlookAuth {
   // MailboxSettings.ReadWrite is required for the messageRules API (block
   // rules) — confirmed by Microsoft's own docs to be supported for personal
   // Microsoft accounts (not just work/school), not just Mail.ReadWrite/Send.
-  static readonly SCOPES = ['Mail.ReadWrite', 'Mail.Send', 'MailboxSettings.ReadWrite', 'offline_access'];
+  // mryan: read-only fork — least privilege (security review 2026-12-11). Write/send/rule tools will fail with 403.
+  static readonly SCOPES = ['Mail.Read', 'offline_access'];
 
   private pca: InstanceType<typeof PublicClientApplication>;
   private cryptoProvider: InstanceType<typeof CryptoProvider>;

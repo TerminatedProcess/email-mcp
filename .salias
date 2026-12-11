@@ -1,0 +1,8 @@
+# email-mcp (fork of marlinjai/email-mcp) — read-only Outlook/Gmail MCP for myhelper
+# Service: email-mcp.service on :3110 (PortHub lease), via supergateway. Skill: email-access.
+alias emb 'npm ci --ignore-scripts; and npm run build'
+alias emst 'systemctl --user status email-mcp.service'
+alias emrs 'systemctl --user restart email-mcp.service'
+alias emlog 'journalctl --user -u email-mcp.service -f'
+alias emsetup 'node dist/setup/wizard.js'
+# sync from upstream: gitupdate (global fish function)
